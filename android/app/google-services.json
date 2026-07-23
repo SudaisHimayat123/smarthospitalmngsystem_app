@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "436504726403",
+    "firebase_url": "https://hospital-mng-4b633-default-rtdb.firebaseio.com",
+    "project_id": "hospital-mng-4b633",
+    "storage_bucket": "hospital-mng-4b633.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436504726403:android:358efd1dd97382945f84b6",
+        "android_client_info": {
+          "package_name": "com.example.hospitalmng_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm_bcaeJrx8gGEdqx8zHrOS9gXMH-dNC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
